@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Haptics Repro",
+    "slug": "haptics-repro",
+    "scheme": "hapticsrepro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-router"],
+    "ios": {
+      "bundleIdentifier": "com.example.hapticsrepro"
+    },
+    "android": {
+      "package": "com.example.hapticsrepro"
+    }
+  }
+}
